@@ -1,16 +1,18 @@
 # LumenPlay · Listas actualizables
 
 Listas M3U para **LumenPlay**, la app familiar de IPTV (Perú). Este repositorio
-permite actualizar las señales **sin recompilar el APK**: la app descarga la
-lista una vez al día y conserva tus canales; solo renueva los enlaces.
+permite actualizar las señales **sin recompilar el APK**: la app descarga las
+listas una vez al día y conserva tus canales; solo renueva los enlaces.
 
 ## Cómo usarlo en la app
 
 1. Abre **Ajustes** en LumenPlay.
-2. En **“URL(s) de mi lista actualizable”** pega:
+2. En **“URL(s) de mi lista actualizable”** pega las tres URLs, una por línea:
 
    ```
    https://raw.githubusercontent.com/cyaseriv1-cloud/lumenplay-listas/main/listas/peru.m3u
+   https://raw.githubusercontent.com/cyaseriv1-cloud/lumenplay-listas/main/listas/deportes.m3u
+   https://raw.githubusercontent.com/cyaseriv1-cloud/lumenplay-listas/main/listas/cine.m3u
    ```
 
 3. Pulsa **Guardar URL** y luego **Actualizar ahora**.
@@ -19,24 +21,65 @@ Puedes pegar **varias URLs, una por línea**: la app las prueba en orden (tu
 lista remota manda; después tu lista propia; por último IPTV-ORG). Si una señal
 cae, el reproductor pasa sola a la siguiente y **nunca borra canales**.
 
+### Espejo alternativo (jsDelivr)
+
+Si `raw.githubusercontent.com` no carga en tu red, usa estas:
+
+```
+https://cdn.jsdelivr.net/gh/cyaseriv1-cloud/lumenplay-listas@main/listas/peru.m3u
+https://cdn.jsdelivr.net/gh/cyaseriv1-cloud/lumenplay-listas@main/listas/deportes.m3u
+https://cdn.jsdelivr.net/gh/cyaseriv1-cloud/lumenplay-listas@main/listas/cine.m3u
+```
+
 ## Contenido
 
 | Archivo | Para qué sirve |
 |---|---|
-| `listas/peru.m3u` | **La que usa la app.** Canales de TV abierta peruana con los metadatos de LumenPlay (`tvg-id`, logo, categoría) y las señales frescas de IPTV-SV. |
+| `listas/peru.m3u` | **TV abierta peruana.** 47 canales y 67 señales, con los metadatos de LumenPlay (`tvg-id`, logo, categoría) y las señales frescas de IPTV-SV. |
+| `listas/deportes.m3u` | **Deportes legal y gratis.** 9 canales oficiales en español: FIFA+, beIN SPORTS XTRA, Red Bull TV, DeporTV y Pluto TV. |
+| `listas/cine.m3u` | **Cine legal y gratis.** 17 canales oficiales en español: Pluto TV Cine (LatAm y España) y SensaCine TV. |
 | `listas/iptvsv-completa.m3u` | Copia de referencia de IPTV-SV (~1.886 canales de Latinoamérica y España). No la usa la app por defecto. |
-| `fuentes/peru-base.m3u` | Metadatos base (lista incluida en LumenPlay) que usa el generador. |
+| `fuentes/peru-base.m3u` | Metadatos base (lista incluida en LumenPlay) que usa el generador de Perú. |
 | `scripts/generar_peru.py` | Regenera `listas/peru.m3u` a partir de las dos fuentes. |
+| `scripts/generar_extras.py` | Regenera `listas/deportes.m3u` y `listas/cine.m3u` desde IPTV-ORG. |
 
-### Por qué no uso la lista completa directamente
+### Deportes (9 canales)
 
-IPTV-SV trae ~1.886 canales y casi ninguno tiene `tvg-id`. Si se copiara tal
-cual, LumenPlay crearía cientos de canales duplicados y el catálogo pasaría de
-~1.000 a ~2.900 elementos. `listas/peru.m3u` resuelve eso: empareja los canales
-de Perú con los metadatos que ya tiene la app (37 canales) y añade solo los
-que faltan (10). Resultado: **47 canales, 67 señales**, sin duplicados.
+| Canal | Qué ofrece |
+|---|---|
+| FIFA+ (Latinoamérica) | Partidos, resúmenes y archivo oficial de FIFA. |
+| beIN SPORTS XTRA (Español) | Fútbol y deportes de beIN en versión gratuita. |
+| Red Bull TV | Deportes extremos, motores y eventos Red Bull. |
+| DeporTV | Deporte público argentino, con fútbol y eventos. |
+| Pluto TV Deportes | Deportes variados en español. |
+| Pluto TV Peleas | Boxeo, artes marciales y combates. |
+| Pluto TV Competencias | Programas de competencia y deportes. |
+| Pluto TV Velocidad | Automovilismo y motores. |
+| Pluto TV E-Sports | Videojuegos y competiciones. |
 
-## Actualizar la lista
+### Cine (17 canales)
+
+Pluto TV Cine Estelar, Acción, Clásico, Comedia, Drama, Crimen, Suspenso,
+Romance, Familia, Inspirador, Nuestro Cine, A La Mexicana, Sci-Fi, Cine de
+Autor, Western, Catástrofes y **SensaCine TV**.
+
+> El grupo se llama **“Cartelera”** a propósito. LumenPlay manda a la pestaña
+> *Películas* cualquier grupo que contenga la palabra “cine”; con “Cartelera”
+> estos canales se quedan como **TV en vivo**, que es lo correcto.
+
+## Por qué no están ESPN, Fox Sports, TNT Sports o DSports
+
+Porque son canales **premium de pago** y emitirlos gratis sería piratería.
+Este repositorio solo reúne señales que las propias emisoras publican de forma
+abierta: FIFA+, beIN SPORTS XTRA, Red Bull TV, DeporTV, Pluto TV y SensaCine.
+No hay DRM, ni bypass de geobloqueo, ni listas de pago.
+
+La app tampoco incluye canales de origen desconocido: se descartaron enlaces
+de IPTV-ORG que no pertenecen a un proveedor oficial identificable.
+
+## Actualizar las listas
+
+### Perú
 
 1. Descarga el `IPTVSV.m3u` actualizado desde
    <https://raw.githubusercontent.com/JMigue85/IPTV-SV/main/IPTVSV.m3u>.
@@ -47,18 +90,29 @@ que faltan (10). Resultado: **47 canales, 67 señales**, sin duplicados.
    python scripts/generar_peru.py
    ```
 
+### Deportes y cine
+
+```bash
+python scripts/generar_extras.py
+```
+
+El script descarga las listas públicas de IPTV-ORG, elige solo los `tvg-id`
+oficiales de la selección curada y vuelve a escribir los dos archivos.
+
 4. Sube los cambios. La app los tomará en el siguiente refresco diario (o al
    pulsar **Actualizar ahora**).
 
 ## Origen, licencia y créditos
 
-- **Datos y recopilación original:** [IPTV-SV](https://github.com/JMigue85/IPTV-SV),
-  de **JMigue85**, publicado bajo **GNU General Public License v3.0**.
-- Este repositorio es una **versión modificada** de esa obra: se filtró a
-  Perú y se unificaron los metadatos para LumenPlay. Se distribuye bajo la
-  **misma licencia GPL-3.0**; el texto completo está en [`LICENSE`](LICENSE).
-- La lista de metadatos base (`fuentes/peru-base.m3u`) es la que ya incluye
-  la app LumenPlay.
+- **TV peruana:** datos y recopilación original de
+  [IPTV-SV](https://github.com/JMigue85/IPTV-SV), de **JMigue85**, publicado
+  bajo **GNU General Public License v3.0**. Este repositorio es una **versión
+  modificada**: se filtró a Perú y se unificaron los metadatos para LumenPlay.
+- **Deportes y cine:** enlaces de [iptv-org/iptv](https://github.com/iptv-org/iptv),
+  publicado bajo **The Unlicense** (dominio público). Solo se seleccionaron
+  canales oficiales y gratuitos.
+- El repositorio completo se distribuye bajo **GPL-3.0** por la parte derivada
+  de IPTV-SV; el texto está en [`LICENSE`](LICENSE).
 
 ## Aviso
 
