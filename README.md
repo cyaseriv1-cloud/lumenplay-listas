@@ -7,34 +7,42 @@ listas una vez al día y conserva tus canales; solo renueva los enlaces.
 ## Cómo usarlo en la app
 
 1. Abre **Ajustes** en LumenPlay.
-2. En **“URL(s) de mi lista actualizable”** pega las tres URLs, una por línea:
+2. En **“URL(s) de mi lista actualizable”** pega esta URL:
 
    ```
-   https://raw.githubusercontent.com/cyaseriv1-cloud/lumenplay-listas/main/listas/peru.m3u
-   https://raw.githubusercontent.com/cyaseriv1-cloud/lumenplay-listas/main/listas/deportes.m3u
-   https://raw.githubusercontent.com/cyaseriv1-cloud/lumenplay-listas/main/listas/cine.m3u
+   https://raw.githubusercontent.com/cyaseriv1-cloud/lumenplay-listas/main/listas/lumenplay.m3u
    ```
 
 3. Pulsa **Guardar URL** y luego **Actualizar ahora**.
 
-Puedes pegar **varias URLs, una por línea**: la app las prueba en orden (tu
-lista remota manda; después tu lista propia; por último IPTV-ORG). Si una señal
-cae, el reproductor pasa sola a la siguiente y **nunca borra canales**.
+Esa lista ya trae **Perú + deportes + cine** en un solo archivo. También puedes
+pegar **varias URLs, una por línea**: la app las prueba en orden (tu lista
+remota manda; después tu lista propia; por último IPTV-ORG). Si una señal cae,
+el reproductor pasa sola a la siguiente y **nunca borra canales**.
 
 ### Espejo alternativo (jsDelivr)
 
-Si `raw.githubusercontent.com` no carga en tu red, usa estas:
+Si `raw.githubusercontent.com` no carga en tu red, usa esta:
 
 ```
-https://cdn.jsdelivr.net/gh/cyaseriv1-cloud/lumenplay-listas@main/listas/peru.m3u
-https://cdn.jsdelivr.net/gh/cyaseriv1-cloud/lumenplay-listas@main/listas/deportes.m3u
-https://cdn.jsdelivr.net/gh/cyaseriv1-cloud/lumenplay-listas@main/listas/cine.m3u
+https://cdn.jsdelivr.net/gh/cyaseriv1-cloud/lumenplay-listas@main/listas/lumenplay.m3u
+```
+
+### URLs individuales (opcional)
+
+Si quieres activar solo una parte, pega la que necesites:
+
+```
+https://raw.githubusercontent.com/cyaseriv1-cloud/lumenplay-listas/main/listas/peru.m3u
+https://raw.githubusercontent.com/cyaseriv1-cloud/lumenplay-listas/main/listas/deportes.m3u
+https://raw.githubusercontent.com/cyaseriv1-cloud/lumenplay-listas/main/listas/cine.m3u
 ```
 
 ## Contenido
 
 | Archivo | Para qué sirve |
 |---|---|
+| `listas/lumenplay.m3u` | **La recomendada.** Une Perú + deportes + cine: 73 canales y 93 señales. Es la que conviene pegar en Ajustes. |
 | `listas/peru.m3u` | **TV abierta peruana.** 47 canales y 67 señales, con los metadatos de LumenPlay (`tvg-id`, logo, categoría) y las señales frescas de IPTV-SV. |
 | `listas/deportes.m3u` | **Deportes legal y gratis.** 9 canales oficiales en español: FIFA+, beIN SPORTS XTRA, Red Bull TV, DeporTV y Pluto TV. |
 | `listas/cine.m3u` | **Cine legal y gratis.** 17 canales oficiales en español: Pluto TV Cine (LatAm y España) y SensaCine TV. |
@@ -42,6 +50,7 @@ https://cdn.jsdelivr.net/gh/cyaseriv1-cloud/lumenplay-listas@main/listas/cine.m3
 | `fuentes/peru-base.m3u` | Metadatos base (lista incluida en LumenPlay) que usa el generador de Perú. |
 | `scripts/generar_peru.py` | Regenera `listas/peru.m3u` a partir de las dos fuentes. |
 | `scripts/generar_extras.py` | Regenera `listas/deportes.m3u` y `listas/cine.m3u` desde IPTV-ORG. |
+| `scripts/combinar.py` | Une las tres listas en `listas/lumenplay.m3u`. |
 
 ### Deportes (9 canales)
 
@@ -99,8 +108,16 @@ python scripts/generar_extras.py
 El script descarga las listas públicas de IPTV-ORG, elige solo los `tvg-id`
 oficiales de la selección curada y vuelve a escribir los dos archivos.
 
-4. Sube los cambios. La app los tomará en el siguiente refresco diario (o al
-   pulsar **Actualizar ahora**).
+### Lista única
+
+Después de actualizar cualquiera de las tres listas, vuelve a unirlas:
+
+```bash
+python scripts/combinar.py
+```
+
+Sube los cambios. La app los tomará en el siguiente refresco diario (o al
+pulsar **Actualizar ahora**).
 
 ## Origen, licencia y créditos
 
