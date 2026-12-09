@@ -51,7 +51,9 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add listas/
+          # La copia de IPTV-SV se descarga en cada ejecución; no se versiona
+          # para no llenar el repositorio con el archivo completo cada semana.
+          git add listas/peru.m3u listas/deportes.m3u listas/cine.m3u listas/lumenplay.m3u
           if git diff --cached --quiet; then
             echo "Sin cambios esta semana."
           else

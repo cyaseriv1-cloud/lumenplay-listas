@@ -3,7 +3,7 @@
 # Pluto TV (LatAm y Espana) y SensaCine TV: canales FAST oficiales.
 # Grupo "Cartelera" para que la app los muestre como TV en vivo.
 # Fuente de enlaces: https://github.com/iptv-org/iptv (Unlicense)
-# Generado: 2026-11-18 - 17 canales - no editar a mano; usa scripts/generar_extras.py
+# Generado: 2026-12-08 - 17 canales - no editar a mano; usa scripts/generar_extras.py
 
 #EXTINF:-1 tvg-id="PlutoTVCineEstelar.us@LatAm" tvg-logo="https://images.pluto.tv/channels/5dcde437229eff00091b6c30/colorLogoPNG_1769014514491.png" group-title="Cartelera",Pluto TV Cine Estelar
 https://jmp2.uk/plu-5dcde437229eff00091b6c30.m3u8

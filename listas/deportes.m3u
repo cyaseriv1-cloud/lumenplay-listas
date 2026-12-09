@@ -4,7 +4,7 @@
 # Pluto TV Deportes/Peleas/Competencias/Velocidad/E-Sports.
 # No incluye canales premium de pago (ESPN, Fox Sports, TNT, DSports...).
 # Fuente de enlaces: https://github.com/iptv-org/iptv (Unlicense)
-# Generado: 2026-11-18 - 9 canales - no editar a mano; usa scripts/generar_extras.py
+# Generado: 2026-12-08 - 9 canales - no editar a mano; usa scripts/generar_extras.py
 
 #EXTINF:-1 tvg-id="FIFAPlus.uk@HispanicAmerica" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png" group-title="Deportes",FIFA+ (Latinoamérica)
 https://6c849fb3.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctbXhfRklGQVBsdXNTcGFuaXNoLTFfSExT/playlist.m3u8
