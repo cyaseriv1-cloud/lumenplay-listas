@@ -138,6 +138,8 @@ def write_report(channels: list[dict], state: dict, now: str) -> None:
         f"Actualizado: {now}",
         "",
         "Prueba HTTP de los primeros bytes del manifiesto. No descarga vídeo.",
+        "Con una sola medición, 100% solo significa «respondió esa vez»; el",
+        "ranking gana valor a medida que pasan los días.",
         "",
         "| # | Canal | Señal | OK | Fallos | Dudas | Disponibilidad |",
         "|---:|---|---|---:|---:|---:|---:|",
