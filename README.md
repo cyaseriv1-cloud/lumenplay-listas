@@ -29,7 +29,8 @@ el reproductor pasa sola a la siguiente y **nunca borra canales**.
   histórico tienen. Las caídas quedan al final, como último recurso; no se
   borra ninguna.
 - `fuentes/youtube-oficial.m3u` añade los directos oficiales de TV Perú,
-  TV Perú Noticias, Willax, RPP TV y Exitosa como respaldo. LumenPlay los
+  TV Perú Noticias, Willax, RPP TV, Exitosa, América TV, Latina Noticias y
+  Panamericana Noticias como respaldo. LumenPlay los
   reproduce **dentro de la app** con el reproductor embebido de YouTube y
   mantiene el botón **«Abrir en YouTube oficial»** para cuando YouTube no
   permita el iframe.
@@ -56,7 +57,7 @@ https://raw.githubusercontent.com/cyaseriv1-cloud/lumenplay-listas/main/listas/c
 
 | Archivo | Para qué sirve |
 |---|---|
-| `listas/lumenplay.m3u` | **La recomendada.** Une Perú + deportes + cine + respaldos de YouTube: 78 canales y 99 señales. Es la que conviene pegar en Ajustes. |
+| `listas/lumenplay.m3u` | **La recomendada.** Une Perú + deportes + cine + respaldos de YouTube: 80 canales y 102 señales. Es la que conviene pegar en Ajustes. |
 | `listas/peru.m3u` | **TV abierta peruana.** 50 canales y 68 señales, con los metadatos de LumenPlay (`tvg-id`, logo, categoría) y las señales frescas de IPTV-SV. |
 | `listas/deportes.m3u` | **Deportes legal y gratis.** 9 canales oficiales en español: FIFA+, beIN SPORTS XTRA, Red Bull TV, DeporTV y Pluto TV. |
 | `listas/cine.m3u` | **Cine legal y gratis.** 17 canales oficiales en español: Pluto TV Cine (LatAm y España) y SensaCine TV. |

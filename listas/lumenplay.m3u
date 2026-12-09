@@ -19,6 +19,7 @@ http://205.235.6.29:8000/play/a0ut/index.m3u8?hls
 http://181.224.255.210:8001/play/a0pj/index.m3u8?hls
 
 http://200.59.191.177:8000/play/a0q0/index.m3u8?hls
+https://www.youtube.com/channel/UCGGry4kGWZUqIfG6LLNhOmg/live
 
 #EXTINF:-1 tvg-id="Antena1.pe" tvg-country="PE" tvg-logo="https://i.imgur.com/Bt0yGtw.jpeg" group-title="General",Antena 1
 https://tv.canala1.com:8081/web/video.m3u8
@@ -305,3 +306,9 @@ https://www.youtube.com/channel/UC5j8-2FT0ZMMBkmK72R4aeA/live
 
 #EXTINF:-1 tvg-id="ExitosaTV.pe" tvg-country="PE" tvg-logo="https://i.imgur.com/pu0BSB7.png" group-title="Noticias",Exitosa TV
 https://www.youtube.com/channel/UCxgO_rak_BKZP8VNVmYqbWg/live
+
+#EXTINF:-1 tvg-id="LatinaNoticias.pe" tvg-country="PE" tvg-logo="https://i.imgur.com/MOsWriY.png" group-title="Noticias",Latina Noticias
+https://www.youtube.com/channel/UCpSJ5fGhmAME9Kx2D3ZvN3Q/live
+
+#EXTINF:-1 tvg-id="PanamericanaNoticias.pe" tvg-country="PE" tvg-logo="https://i.imgur.com/uQhEDES.png" group-title="Noticias",Panamericana Noticias
+https://www.youtube.com/channel/UCOyD-kV3zB8Cm4LI4qtd9tA/live

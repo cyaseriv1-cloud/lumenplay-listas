@@ -18,3 +18,12 @@ https://www.youtube.com/channel/UC5j8-2FT0ZMMBkmK72R4aeA/live
 
 #EXTINF:-1 tvg-id="ExitosaTV.pe" tvg-country="PE" tvg-logo="https://i.imgur.com/pu0BSB7.png" group-title="Noticias",Exitosa TV
 https://www.youtube.com/channel/UCxgO_rak_BKZP8VNVmYqbWg/live
+
+#EXTINF:-1 tvg-id="AmericaTelevision.pe" tvg-country="PE" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Am%C3%A9rica_Televisi%C3%B3n.svg/500px-Am%C3%A9rica_Televisi%C3%B3n.svg.png" group-title="General",America Television
+https://www.youtube.com/channel/UCGGry4kGWZUqIfG6LLNhOmg/live
+
+#EXTINF:-1 tvg-id="LatinaNoticias.pe" tvg-country="PE" tvg-logo="https://i.imgur.com/MOsWriY.png" group-title="Noticias",Latina Noticias
+https://www.youtube.com/channel/UCpSJ5fGhmAME9Kx2D3ZvN3Q/live
+
+#EXTINF:-1 tvg-id="PanamericanaNoticias.pe" tvg-country="PE" tvg-logo="https://i.imgur.com/uQhEDES.png" group-title="Noticias",Panamericana Noticias
+https://www.youtube.com/channel/UCOyD-kV3zB8Cm4LI4qtd9tA/live
