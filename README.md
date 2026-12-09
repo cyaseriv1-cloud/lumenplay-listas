@@ -20,6 +20,20 @@ pegar **varias URLs, una por línea**: la app las prueba en orden (tu lista
 remota manda; después tu lista propia; por último IPTV-ORG). Si una señal cae,
 el reproductor pasa sola a la siguiente y **nunca borra canales**.
 
+### Estabilidad y YouTube
+
+- `monitorear-senales.yml` prueba todas las señales **una vez al día** y guarda
+  el histórico en `estado/senales.json`. El ranking legible está en
+  [`estado/ranking.md`](estado/ranking.md).
+- La regeneración semanal reordena cada canal con las señales que mejor
+  histórico tienen. Las caídas quedan al final, como último recurso; no se
+  borra ninguna.
+- `fuentes/youtube-oficial.m3u` añade los directos oficiales de TV Perú,
+  TV Perú Noticias, Willax, RPP TV y Exitosa como respaldo. LumenPlay los
+  reproduce **dentro de la app** con el reproductor embebido de YouTube y
+  mantiene el botón **«Abrir en YouTube oficial»** para cuando YouTube no
+  permita el iframe.
+
 ### Espejo alternativo (jsDelivr)
 
 Si `raw.githubusercontent.com` no carga en tu red, usa esta:
@@ -42,15 +56,20 @@ https://raw.githubusercontent.com/cyaseriv1-cloud/lumenplay-listas/main/listas/c
 
 | Archivo | Para qué sirve |
 |---|---|
-| `listas/lumenplay.m3u` | **La recomendada.** Une Perú + deportes + cine: 73 canales y 93 señales. Es la que conviene pegar en Ajustes. |
-| `listas/peru.m3u` | **TV abierta peruana.** 47 canales y 67 señales, con los metadatos de LumenPlay (`tvg-id`, logo, categoría) y las señales frescas de IPTV-SV. |
+| `listas/lumenplay.m3u` | **La recomendada.** Une Perú + deportes + cine + respaldos de YouTube: 78 canales y 99 señales. Es la que conviene pegar en Ajustes. |
+| `listas/peru.m3u` | **TV abierta peruana.** 50 canales y 68 señales, con los metadatos de LumenPlay (`tvg-id`, logo, categoría) y las señales frescas de IPTV-SV. |
 | `listas/deportes.m3u` | **Deportes legal y gratis.** 9 canales oficiales en español: FIFA+, beIN SPORTS XTRA, Red Bull TV, DeporTV y Pluto TV. |
 | `listas/cine.m3u` | **Cine legal y gratis.** 17 canales oficiales en español: Pluto TV Cine (LatAm y España) y SensaCine TV. |
 | `listas/iptvsv-completa.m3u` | Copia de referencia de IPTV-SV (~1.886 canales de Latinoamérica y España). No la usa la app por defecto. |
 | `fuentes/peru-base.m3u` | Metadatos base (lista incluida en LumenPlay) que usa el generador de Perú. |
+| `fuentes/youtube-oficial.m3u` | Directos oficiales de YouTube que se añaden como respaldo de las señales IPTV. |
+| `estado/ranking.md` | Ranking de estabilidad de las señales, generado por el monitor diario. |
 | `scripts/generar_peru.py` | Regenera `listas/peru.m3u` a partir de las dos fuentes. |
 | `scripts/generar_extras.py` | Regenera `listas/deportes.m3u` y `listas/cine.m3u` desde IPTV-ORG. |
+| `scripts/monitor_senales.py` | Prueba las señales y actualiza el histórico de estabilidad. |
+| `scripts/ordenar_por_estabilidad.py` | Pone primero las señales con mejor histórico y al final las caídas. |
 | `scripts/combinar.py` | Une las tres listas en `listas/lumenplay.m3u`. |
+| `scripts/anadir_youtube.py` | Añade los directos de YouTube a la lista única. |
 
 ### Deportes (9 canales)
 

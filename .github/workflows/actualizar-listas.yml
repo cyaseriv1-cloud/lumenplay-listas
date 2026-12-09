@@ -42,7 +42,11 @@ jobs:
         run: |
           python scripts/generar_peru.py
           python scripts/generar_extras.py
+          # Pone primero las señales con mejor histórico y al final las caídas.
+          python scripts/ordenar_por_estabilidad.py
           python scripts/combinar.py
+          # Añade los directos oficiales de YouTube como respaldo.
+          python scripts/anadir_youtube.py
 
       - name: Comprobar que las listas no quedaron vacías
         run: |

@@ -136,11 +136,13 @@ https://videoserver.tmcreativos.com:2020/hls/tvcosmos/tvcosmos.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0
 #EXTVLCOPT:http-referrer=https://irtp-player.iblups.net/
 https://cdnhd.iblups.net/hls/777b4d4cc0984575a7d14f6ee57dbcaf7.m3u8
+https://www.youtube.com/channel/UCrAb_x80PtTiN3lCkQOSFPg/live
 
 #EXTINF:-1 tvg-id="TVPeruNoticias.pe" tvg-country="PE" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/TV_Per%C3%BA_Noticias_-_2019_logo.png/960px-TV_Per%C3%BA_Noticias_-_2019_logo.png" group-title="Noticias",TV Peru Noticias (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0
 #EXTVLCOPT:http-referrer=https://irtp-player.iblups.net/
 https://cdnhd.iblups.net/hls/902c1a0395264f269f1160efa00660e47.m3u8
+https://www.youtube.com/channel/UCkZCoc42IipR1ucqJmIehsA/live
 
 #EXTINF:-1 tvg-id="UranioTV.pe" tvg-country="PE" tvg-logo="https://i.imgur.com/EeNpfIr.png" group-title="General",Uranio TV (720p)
 https://live.obslivestream.com/uraniotv/index.m3u8
@@ -161,6 +163,7 @@ http://181.224.255.210:8001/play/a0s7/index.m3u8?hls
 http://45.186.254.75:8000/play/a0ex/index.m3u8
 
 http://45.173.201.19:5000/play/a00v/index.m3u8
+https://www.youtube.com/channel/UCort3mldTtMErPqprSlSfng/live
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/JZ1oTM2.png" tvg-country="PE" group-title="Perú",A1 TV HD
 https://vivatv.juanjuiserver.com:3251/live/a1televisionlive.m3u8
@@ -295,3 +298,10 @@ https://jmp2.uk/plu-6385e82900ab2e000768a058.m3u8
 
 #EXTINF:-1 tvg-id="PlutoTVCatastrofes.de@ES" tvg-logo="https://images.pluto.tv/channels/645a309c5a0cd5000873f609/colorLogoPNG.png" group-title="Cartelera",Pluto TV Catástrofes
 https://jmp2.uk/plu-645a309c5a0cd5000873f609.m3u8
+
+# ===== YouTube oficial (respaldo) =====
+#EXTINF:-1 tvg-id="RPPTV.pe" tvg-country="PE" tvg-logo="https://i.imgur.com/oBz3CgE.png" group-title="Noticias",RPP TV
+https://www.youtube.com/channel/UC5j8-2FT0ZMMBkmK72R4aeA/live
+
+#EXTINF:-1 tvg-id="ExitosaTV.pe" tvg-country="PE" tvg-logo="https://i.imgur.com/pu0BSB7.png" group-title="Noticias",Exitosa TV
+https://www.youtube.com/channel/UCxgO_rak_BKZP8VNVmYqbWg/live

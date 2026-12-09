@@ -1,0 +1,20 @@
+#EXTM3U
+# Canales oficiales de YouTube que emiten en directo.
+# Se añaden como respaldo de las señales IPTV del mismo tvg-id.
+# LumenPlay los abre con el reproductor embebido de YouTube y conserva el
+# botón "Abrir en YouTube oficial" para cuando el iframe no esté disponible.
+
+#EXTINF:-1 tvg-id="TVPeru.pe" tvg-country="PE" tvg-logo="https://i.imgur.com/6io0IrX.png" group-title="General",TV Peru
+https://www.youtube.com/channel/UCrAb_x80PtTiN3lCkQOSFPg/live
+
+#EXTINF:-1 tvg-id="TVPeruNoticias.pe" tvg-country="PE" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/TV_Per%C3%BA_Noticias_-_2019_logo.png/960px-TV_Per%C3%BA_Noticias_-_2019_logo.png" group-title="Noticias",TV Peru Noticias
+https://www.youtube.com/channel/UCkZCoc42IipR1ucqJmIehsA/live
+
+#EXTINF:-1 tvg-id="WillaxTV.pe" tvg-country="PE" tvg-logo="https://i.imgur.com/bZnDDPH.png" group-title="General",Willax TV
+https://www.youtube.com/channel/UCort3mldTtMErPqprSlSfng/live
+
+#EXTINF:-1 tvg-id="RPPTV.pe" tvg-country="PE" tvg-logo="https://i.imgur.com/oBz3CgE.png" group-title="Noticias",RPP TV
+https://www.youtube.com/channel/UC5j8-2FT0ZMMBkmK72R4aeA/live
+
+#EXTINF:-1 tvg-id="ExitosaTV.pe" tvg-country="PE" tvg-logo="https://i.imgur.com/pu0BSB7.png" group-title="Noticias",Exitosa TV
+https://www.youtube.com/channel/UCxgO_rak_BKZP8VNVmYqbWg/live
