@@ -88,6 +88,18 @@ de IPTV-ORG que no pertenecen a un proveedor oficial identificable.
 
 ## Actualizar las listas
 
+### Automático (recomendado)
+
+El flujo `.github/workflows/actualizar-listas.yml` se ejecuta todos los lunes a
+las 06:00 UTC (01:00 en Perú): descarga la última lista de IPTV-SV, regenera
+Perú, deportes, cine y la lista única, y sube los cambios si hay alguno.
+
+También se puede lanzar a mano desde **Actions → Actualizar listas → Run
+workflow**. La app no se recompila: descarga `listas/lumenplay.m3u` en su
+refresco diario. Para verlo al instante, pulsa **Actualizar ahora** en Ajustes.
+
+Los pasos manuales quedan como respaldo:
+
 ### Perú
 
 1. Descarga el `IPTVSV.m3u` actualizado desde

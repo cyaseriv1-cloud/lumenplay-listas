@@ -1,0 +1,60 @@
+name: Actualizar listas
+
+on:
+  schedule:
+    # Todos los lunes a las 06:00 UTC (01:00 en Perú).
+    - cron: "0 6 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: actualizar-listas
+  cancel-in-progress: false
+
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Descargar el repositorio
+        uses: actions/checkout@v4
+
+      - name: Preparar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Descargar la última lista de IPTV-SV
+        run: |
+          curl -fsSL --retry 3 --retry-delay 5 --max-time 120 \
+            "https://raw.githubusercontent.com/JMigue85/IPTV-SV/main/IPTVSV.m3u" \
+            -o listas/iptvsv-completa.m3u
+
+      - name: Regenerar Perú, deportes y cine
+        run: |
+          python scripts/generar_peru.py
+          python scripts/generar_extras.py
+          python scripts/combinar.py
+
+      - name: Comprobar que las listas no quedaron vacías
+        run: |
+          for archivo in listas/peru.m3u listas/deportes.m3u listas/cine.m3u listas/lumenplay.m3u; do
+            if ! grep -q '^#EXTINF' "$archivo"; then
+              echo "ERROR: $archivo no tiene canales"
+              exit 1
+            fi
+          done
+
+      - name: Guardar cambios
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add listas/
+          if git diff --cached --quiet; then
+            echo "Sin cambios esta semana."
+          else
+            git commit -m "Actualiza listas $(date -u +%Y-%m-%d)"
+            git push
+          fi
